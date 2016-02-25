@@ -4,3 +4,6 @@
 
 # Checkbox and radio
 - `align` with `"start"` / `"end"` or `"before"` / `"after"`
+
+# Progress
+- `progress-circle` vs `progress-circular`

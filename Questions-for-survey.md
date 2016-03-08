@@ -4,6 +4,7 @@
 
 # Checkbox and radio
 - `align` with `"start"` / `"end"` or `"before"` / `"after"`
+- Follow native `indeterminate` / `checked` behavior, or setting one un-sets the other.
 
 # Progress
 - `progress-circle` vs `progress-circular`

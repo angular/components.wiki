@@ -8,5 +8,5 @@
 * [md-checkbox](https://drive.google.com/open?id=1Phg1DbNdN3RXfLtIWFGlBu3eNWqyblaDQO5g7v3BWqk)
 * [md-radio-button](https://drive.google.com/open?id=1WbJ6VPqwS15fd_JW5OK2Ek9E2N_wHa5TUWL07jCjCr0)
 * [Overlays](https://drive.google.com/open?id=1jSMjkKSdzbQa2cuCeSFpzFAwDHr7xY4eqsXkfF6MeqA)
-* [Gestures](https://docs.google.com/document/d/1EKsfUI_e7UV5J3934ia8AxG8YkDiKerOTatG1Qv-qTo/edit)
-* Inputs: in-progress, coming soon
+* Gestures: in progress, coming soon
+* Inputs: in progress, coming soon

@@ -11,5 +11,5 @@
 * [md-list](https://docs.google.com/document/d/1q3AehhZ5YRz2CpxF1g2N8nkgX3WVn8EOjH-dDE6F17Q)
 * [Overlays](https://drive.google.com/open?id=1jSMjkKSdzbQa2cuCeSFpzFAwDHr7xY4eqsXkfF6MeqA)
 * [Elevation](https://docs.google.com/document/d/1W3NGSLqDZzjbBBLW2C6y_6NUxtvdZAVaJvg58LY3Q0E)
-* Gestures: in progress, coming soon
+* [Gestures](https://docs.google.com/document/d/1EKsfUI_e7UV5J3934ia8AxG8YkDiKerOTatG1Qv-qTo)
 * md-tabs: in progress, coming soon

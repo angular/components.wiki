@@ -16,7 +16,7 @@ Replace `jelbourn` with the name of your github fork. Assumes the main repo is `
 	br-name = "!git rev-parse --abbrev-ref HEAD"
 	url = "!f() { URL=$(git config --get remote.upstream-http.url); echo ${URL/.git/}; }; f"
   sync = !git fetch upstream && git rebase upstream/master
-  export = "!sh ~/scripts/github-pr-export.sh"url)/compare/master...jelbourn:$(git br-name)?expand=1"
+  export = "!sh ~/scripts/github-pr-export.sh"
   submit = "!git push upstream $(git br-name):master"
   patch = "!f() { URL=$(git config --get remote.upstream-http.url); curl -L ${URL/.git//pull/$1.patch} | git am; }; f"
 ```

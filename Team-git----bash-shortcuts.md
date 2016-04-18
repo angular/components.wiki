@@ -16,9 +16,27 @@ Replace `jelbourn` with the name of your github fork. Assumes the main repo is `
 	br-name = "!git rev-parse --abbrev-ref HEAD"
 	url = "!f() { URL=$(git config --get remote.upstream-http.url); echo ${URL/.git/}; }; f"
   sync = !git fetch upstream && git rebase upstream/master
-  export = "!git push -f jelbourn $(git br-name) ; echo 'Create PR:'; echo $(git url)/compare/master...jelbourn:$(git br-name)?expand=1"
+  export = "!sh ~/scripts/github-pr-export.sh"url)/compare/master...jelbourn:$(git br-name)?expand=1"
   submit = "!git push upstream $(git br-name):master"
   patch = "!f() { URL=$(git config --get remote.upstream-http.url); curl -L ${URL/.git//pull/$1.patch} | git am; }; f"
+```
+
+### @jelbourn's `git export` script:
+```sh
+#!/usr/bin/env bash
+
+git push -f jelbourn $(git br-name)
+git fetch upstream refs/pull/*/head:refs/remotes/upstream/pr/* > /dev/null
+SHA=$(git rev-parse HEAD)
+PR_BRANCH=$(git branch -ra --contains ${SHA} | grep 'pr/')
+if [ "${PR_BRANCH}" = "" ]; then
+  echo 'Create PR:'
+  echo $(git url)/compare/master...jelbourn:$(git br-name)?expand=1
+else
+  PR_NUMBER=$(echo ${PR_BRANCH} | cut -d'/' -f4)
+  PR_URL=$(git url)/pull/${PR_NUMBER}
+  echo "Exported to ${PR_URL}"
+fi
 ```
 
 ### Pull request merge function

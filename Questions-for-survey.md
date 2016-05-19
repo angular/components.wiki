@@ -8,3 +8,6 @@
 
 # Progress
 - `progress-circle` vs `progress-circular`
+
+# Overlay
+- `{originX: 'start', originY: 'bottom'}` vs. `new OriginPos({x: 'start', y: 'bottom'})`

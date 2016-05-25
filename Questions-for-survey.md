@@ -7,7 +7,7 @@
 - Follow native `indeterminate` / `checked` behavior, or setting one un-sets the other.
 
 # Progress
-- `progress-circle` vs `progress-circular`
+- `progress-circle` vs `progress-circular` vs `progress-spinner`
 
 # Overlay
 - `{originX: 'start', originY: 'bottom'}` vs. 

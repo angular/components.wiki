@@ -10,7 +10,7 @@ You should have a file called `pre-commit.sample` inside of your `.git/hooks` fo
 1. Add the code for the hook to `[project]/.git/hooks/pre-commit.sample`
 2. **Rename** `[project]/.git/hooks/pre-commit.sample` to `[project]/.git/hooks/pre-commit` (remove the `.sample`)
 
-**NOTE**: Please rename `pre-commit.sample` and don't create a new file called `pre-commit`. If you do the latter, you have to update permissions and I haven't found a good explanation as to how to do that yet.
+**NOTE**: It is usually a better idea to actually rename the sample file rather than create a new file and name it `pre-commit` because the permissions have to change. If you do decide to create a new file you need to update the permissions of it with `chmod +x pre-commit`. I haven't tried this and can't say it actually works so try at your own risk.
 
 You should now have a `pre-commit` file inside of `.git/hooks` that contains the given hook.
 

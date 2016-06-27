@@ -3,7 +3,7 @@
 - `noink` vs `no-ink` vs `ink="false"`
 
 # Checkbox and radio
-- `align` with `"start"` / `"end"` or `"before"` / `"after"`
+- `align` with `"start"` / `"end"` or `"before"` / `"after"` or `"left"` / `"right"`
 - Follow native `indeterminate` / `checked` behavior, or setting one un-sets the other.
 
 # Progress

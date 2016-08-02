@@ -12,6 +12,8 @@
 * [md-icon](https://docs.google.com/document/d/1WkIuytN4mRi1uGopyUX9y0E7BmlTGJJv_-6gMirvNXI/preview)
 * [md-tabs](https://docs.google.com/document/d/1djxF6AKGijZl6LOoJ0asFbkf1-GqSAp1CSIyurtKVog/preview)
 * [md-menu](https://docs.google.com/document/d/1cSUrY2WAqSN8ePldLLqrEVkk2BkYbPB2fysC6brvj4Q/preview)
+* [md-button-toggle](https://docs.google.com/document/d/1WwTKHdXZY51FzK1uGldM25OeXqY83STqURWdo0-jAKc/preview)
+* [md-slider](https://docs.google.com/document/d/1md3bylvfs9hKMX8RnGNazG--wL2SGopAp1BgwZeZxZk/preview)
 * [Overlays](https://docs.google.com/document/d/1jSMjkKSdzbQa2cuCeSFpzFAwDHr7xY4eqsXkfF6MeqA/preview)
 * [Elevation](https://docs.google.com/document/d/1W3NGSLqDZzjbBBLW2C6y_6NUxtvdZAVaJvg58LY3Q0E/preview)
 * [Gestures](https://docs.google.com/document/d/1EKsfUI_e7UV5J3934ia8AxG8YkDiKerOTatG1Qv-qTo/preview)

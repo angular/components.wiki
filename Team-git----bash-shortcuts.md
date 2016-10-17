@@ -2,7 +2,7 @@
 This is a collection of team members' git and bash shortcuts that other may (or may not) find useful.
 
 ### @jelbourn's .gitconfig aliases
-Replace `jelbourn` with the name of your github fork. Assumes the main repo is `upstream`.
+Replace `jelbourn` with the name of your github fork. Assumes you have an `https` remote for upstream called `upstream-http`.
 ```
 [alias]
 	co = checkout

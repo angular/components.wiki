@@ -22,7 +22,7 @@ Replace `jelbourn` with the name of your github fork. Assumes you have an `https
 ```
 
 ### @jelbourn's `git export` script:
-(assumed you've [set up your remote to fetch pull requests](https://gist.github.com/piscisaureus/3342247))
+(assumes you've [set up your remote to fetch pull requests](https://gist.github.com/piscisaureus/3342247))
 ```sh
 #!/usr/bin/env bash
 

@@ -10,7 +10,7 @@ Replace `jelbourn` with the name of your github fork. Assumes you have an `https
 	df = diff
 	dif = diff
 	ca = commit -a
-	ri = git rebase -i upstream/master
+	ri = rebase -i upstream/master
 	added = diff --cached --name-only
 	cam = commit -a --amend --no-edit
 	br-name = "!git rev-parse --abbrev-ref HEAD"

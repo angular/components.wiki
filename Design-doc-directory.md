@@ -21,3 +21,4 @@
 * [MdSnackbar](https://docs.google.com/document/d/1XuD-sfGjZRB-TVFMULmD_FOSsOVJACVRy3XRJsQyYeQ/preview)
 * [Overlays](https://docs.google.com/document/d/1jSMjkKSdzbQa2cuCeSFpzFAwDHr7xY4eqsXkfF6MeqA/preview)
 * [Elevation](https://docs.google.com/document/d/1W3NGSLqDZzjbBBLW2C6y_6NUxtvdZAVaJvg58LY3Q0E/preview)
+* [Typography](https://docs.google.com/document/d/1PK0Whj3buKnnT3-JUwHRJGypgp_y94lssqESVMnJnYk/edit?usp=sharing)

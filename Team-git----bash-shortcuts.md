@@ -10,7 +10,8 @@ Replace `jelbourn` with the name of your github fork. Assumes you have an `https
 	df = diff
 	dif = diff
 	ca = commit -a
-	ri = rebase -i upstream/master
+	c-p = cherry-pick
+	dif = !git diff -- . ':(exclude)yarn.lock'
 	added = diff --cached --name-only
 	cam = commit -a --amend --no-edit
 	br-name = "!git rev-parse --abbrev-ref HEAD"
@@ -38,21 +39,4 @@ else
   PR_URL=$(git url)/pull/${PR_NUMBER}
   echo "Exported to ${PR_URL}"
 fi
-```
-
-### Pull request merge function
-Bash function to patch a pull request into your local. Assumes the main repo is `upstream`.
-Originally written by @pkozlowski-opensource, modified by @jelbourn
-```bash
-# Merge locally a pull request from GitHub; amends the commit message to include PR number
-# Usage: `ghpr 1234`
-function ghpr() {
-    pr=${1:?"Pull request number is mandatory"}
-    remote_url=$(git config --get remote.upstream.url)
-    pr_patch_url=${remote_url/.git//pull/$1.patch}
-    echo ${pr_patch_url}
-    curl -kL ${pr_patch_url} | git am -3 && git commit --amend -m "$(git show --format=%B HEAD -s)
-
-Closes #${pr}"
-}
 ```
